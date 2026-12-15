@@ -16,8 +16,8 @@ infinite elastic–plastic matrix.
 
 <p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/perfect_3d.png" width="100%"></p>
 
-*Perfect plasticity, 3D cut-away. The grey sphere is the precipitate; the bright
-shell is the plastic zone, where the von Mises stress reaches the yield stress.*
+**Figure 1.** Perfect plasticity, 3D cut-away. The grey sphere is the precipitate; the bright
+shell is the plastic zone, where the von Mises stress reaches the yield stress.
 
 ## Contents
 1. [Summary of results](#1-summary-of-results)
@@ -75,49 +75,67 @@ shell is the plastic zone, where the von Mises stress reaches the yield stress.*
 
 <p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/perfect_stress.png" width="100%"></p>
 
-*Radial and hoop stress along a line through the centre. Inside the plastic zone
+**Figure 2.** Radial and hoop stress along a line through the centre. Inside the plastic zone
 the hoop and radial stress differ by exactly σ<sub>y</sub>; outside it they decay
-as r⁻³.*
+as r⁻³.
 
 <p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/perfect_plastic_strain.png" width="100%"></p>
 
-*Plastic strain. It is largest at the precipitate surface and falls to zero at the
-edge of the plastic zone, r = 1.54 R.*
+**Figure 3.** Plastic strain. It is largest at the precipitate surface and falls to zero at the
+edge of the plastic zone, r = 1.54 R.
 
 <p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/perfect_maps.png" width="100%"></p>
+
+**Figure 4.** Mid-plane section. Left: von Mises stress, capped at the yield stress in the plastic shell. Right: equivalent plastic strain, confined to the shell between r = R and r = 1.54 R.
 
 ## 4. Linear hardening
 
 <p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/linear_stress.png" width="100%"></p>
+
+**Figure 5.** Radial and hoop stress along a line through the centre, linear hardening.
+
 <p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/linear_plastic_strain.png" width="100%"></p>
 
-*With hardening, the stress inside the precipitate is more compressive
+**Figure 6.** Plastic strain, linear hardening. With hardening, the stress inside the precipitate is more compressive
 (−1.86 σ<sub>y</sub> instead of −1.53 σ<sub>y</sub>) and the peak plastic strain is
-smaller (0.93 % instead of 1.45 %). The plastic-zone radius is unchanged.*
+smaller (0.93 % instead of 1.45 %). The plastic-zone radius is unchanged.
 
 <p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/linear_maps.png" width="100%"></p>
+
+**Figure 7.** Mid-plane section, linear hardening. The von Mises stress now rises above the yield stress at the precipitate surface.
+
 <p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/linear_3d.png" width="100%"></p>
+
+**Figure 8.** Linear hardening, 3D cut-away. The highest stress is in a thin layer at the precipitate surface.
 
 ## 5. Power-law hardening
 
 <p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/power_stress.png" width="100%"></p>
+
+**Figure 9.** Radial and hoop stress along a line through the centre, power-law hardening.
+
 <p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/power_plastic_strain.png" width="100%"></p>
 
-*The analytical curves for the power law are the analytical data in
+**Figure 10.** Plastic strain, power-law hardening. The analytical curves for the power law are the analytical data in
 [results/analytical/](results/analytical/). The softer, low-yield matrix gives a
-much wider plastic zone, extending to 3.4 R.*
+much wider plastic zone, extending to 3.4 R.
 
 <p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/power_maps.png" width="100%"></p>
+
+**Figure 11.** Mid-plane section, power-law hardening. The plastic zone is much wider than for the other two cases.
+
 <p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/power_3d.png" width="100%"></p>
+
+**Figure 12.** Power-law hardening, 3D cut-away. The plastic shell extends to 3.4 times the precipitate radius.
 
 ## 6. Effect of hardening
 
 <p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/hardening_comparison.png" width="100%"></p>
 
-*Von Mises stress for the three hardening laws on the same material (perfect and
+**Figure 13.** Von Mises stress for the three hardening laws on the same material (perfect and
 linear parameters above; power law with K = 0.286 GPa, n = 0.5). Outside the
 plastic zone the three fields are identical: the plastic-zone radius does not
-depend on the hardening law.*
+depend on the hardening law.
 
 ## 7. Data
 
