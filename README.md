@@ -14,7 +14,7 @@ coupled to J2 radial-return plasticity, for three hardening laws:
 Every case is compared with the analytical solution for a misfitting sphere in an
 infinite elastic–plastic matrix.
 
-<p align="center"><img src="figures/perfect_3d.png" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/perfect_3d.png" width="100%"></p>
 
 *Perfect plasticity, 3D cut-away. The grey sphere is the precipitate; the bright
 shell is the plastic zone, where the von Mises stress reaches the yield stress.*
@@ -73,46 +73,46 @@ shell is the plastic zone, where the von Mises stress reaches the yield stress.*
 
 ## 3. Perfect plasticity
 
-<p align="center"><img src="figures/perfect_stress.png" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/perfect_stress.png" width="100%"></p>
 
 *Radial and hoop stress along a line through the centre. Inside the plastic zone
 the hoop and radial stress differ by exactly σ<sub>y</sub>; outside it they decay
 as r⁻³.*
 
-<p align="center"><img src="figures/perfect_plastic_strain.png" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/perfect_plastic_strain.png" width="100%"></p>
 
 *Plastic strain. It is largest at the precipitate surface and falls to zero at the
 edge of the plastic zone, r = 1.54 R.*
 
-<p align="center"><img src="figures/perfect_maps.png" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/perfect_maps.png" width="100%"></p>
 
 ## 4. Linear hardening
 
-<p align="center"><img src="figures/linear_stress.png" width="100%"></p>
-<p align="center"><img src="figures/linear_plastic_strain.png" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/linear_stress.png" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/linear_plastic_strain.png" width="100%"></p>
 
 *With hardening, the stress inside the precipitate is more compressive
 (−1.86 σ<sub>y</sub> instead of −1.53 σ<sub>y</sub>) and the peak plastic strain is
 smaller (0.93 % instead of 1.45 %). The plastic-zone radius is unchanged.*
 
-<p align="center"><img src="figures/linear_maps.png" width="100%"></p>
-<p align="center"><img src="figures/linear_3d.png" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/linear_maps.png" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/linear_3d.png" width="100%"></p>
 
 ## 5. Power-law hardening
 
-<p align="center"><img src="figures/power_stress.png" width="100%"></p>
-<p align="center"><img src="figures/power_plastic_strain.png" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/power_stress.png" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/power_plastic_strain.png" width="100%"></p>
 
 *The analytical curves for the power law are the analytical data in
 [results/analytical/](results/analytical/). The softer, low-yield matrix gives a
 much wider plastic zone, extending to 3.4 R.*
 
-<p align="center"><img src="figures/power_maps.png" width="100%"></p>
-<p align="center"><img src="figures/power_3d.png" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/power_maps.png" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/power_3d.png" width="100%"></p>
 
 ## 6. Effect of hardening
 
-<p align="center"><img src="figures/hardening_comparison.png" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/TariqAliCMS/j2-plasticity-misfit-precipitate/2b42abc479deadc5723eeaf1253db815cc0acca7/figures/hardening_comparison.png" width="100%"></p>
 
 *Von Mises stress for the three hardening laws on the same material (perfect and
 linear parameters above; power law with K = 0.286 GPa, n = 0.5). Outside the
