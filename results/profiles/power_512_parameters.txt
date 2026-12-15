@@ -1,0 +1,14 @@
+nx 512
+ny 512
+nz 512
+radius 32
+hardening 2
+C11 295.243
+C12 132.64
+C44 81.3015
+sigma_y 0.0813
+K 0.852
+n 0.5
+misfit 0.01
+max_iterations 5000
+output_every 20

@@ -1,0 +1,8 @@
+nx 512
+ny 512
+nz 512
+radius 40
+hardening 0
+max_iterations 5000
+output_every 10
+tolerance 1e-8
